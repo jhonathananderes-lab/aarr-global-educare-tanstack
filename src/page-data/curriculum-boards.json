@@ -1,0 +1,20 @@
+{
+ "path": "/curriculum-boards/",
+ "headHtml": "\n  <meta charset=\"utf-8\">\n<!-- This site is hosted on Netlify. Anyone can build and deploy a site\n     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=b178d32a-6f31-43c9-896d-7f74d5f1018c\n     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->\n<!-- This site is hosted on Netlify. Anyone can build and deploy a site\n     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=a775a386-97b9-4df8-9c61-93f711f3812e\n     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->\n  <meta http-equiv=\"refresh\" content=\"0; url=/subjects/\">\n  <link rel=\"canonical\" href=\"/subjects/\">\n  <title>Moved permanently | AaRr Global Educare</title>\n  \n<link rel=\"stylesheet\" href=\"/__brand/brand.css\"/>",
+ "bodyAttrs": {},
+ "contentHtml": "<p>This page has moved to <a href=\"/subjects/\">Subjects</a>.</p>",
+ "scripts": [
+  {
+   "kind": "inline",
+   "code": "location.replace('/subjects/');"
+  },
+  {
+   "kind": "src",
+   "src": "/__brand/aarr-data.js"
+  },
+  {
+   "kind": "src",
+   "src": "/__brand/brand.js"
+  }
+ ]
+}

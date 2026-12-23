@@ -1,0 +1,11 @@
+{
+  "name": "AaRr Global Educare",
+  "short_name": "AaRr Global Educare",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0645D7",
+  "icons": [
+    { "src": "/__brand/favicon-64.png", "sizes": "64x64", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,9 @@
+# AaRr Global Educare — robots.txt
+User-agent: *
+Allow: /
+
+# Mirrored legacy assets and internal tooling are not content
+Disallow: /__external/
+Disallow: /_meta/
+
+Sitemap: https://aarr-global-educare.vercel.app/sitemap.xml
